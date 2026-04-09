@@ -282,7 +282,7 @@ function StateTab({ st }) {
       {/* MSA Composite Ranking */}
       <div style={{ background: "#fff", borderRadius: 10, padding: 24, boxShadow: "0 1px 4px rgba(0,0,0,0.07)", marginBottom: 20 }}>
         <h3 style={{ margin: "0 0 16px", color: NAVY }}>MSA Composite Rankings</h3>
-        <ResponsiveContainer width="100%" height={Math.max(200, sortedMSAs.length * 48)}>
+        <ResponsiveContainer width="100%" height={Math.max(180, sortedMSAs.length * 44)}>
           <BarChart data={sortedMSAs} layout="vertical">
             <CartesianGrid strokeDasharray="3 3" stroke="#eee" />
             <XAxis type="number" domain={[60, 100]} tick={{ fontSize: 12 }} />
