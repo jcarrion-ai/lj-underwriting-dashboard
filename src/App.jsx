@@ -218,6 +218,45 @@ const STATES = {
   },
 };
 
+
+/* ════════════════════════════════════════════
+   MARKET SIGNALS — curated from WSJ & The Promote (Ten31)
+   ════════════════════════════════════════════ */
+
+const SIGNALS = [
+  { tag: "Rates", color: GOLD, title: "Fed holds — next move may be up, not down", src: "WSJ · Jun 2026", note: "More Fed officials now see higher rates as the next move. Underwrite refis and exits with no-cut assumptions." },
+  { tag: "Distress", color: RED, title: "S2 Capital dissolves $400M first fund — no return of capital", src: "The Promote · Jul 2026", note: "The 2021–22 value-add multi vintage is washing out. Distressed deal flow and displaced talent are both rising." },
+  { tag: "Distress", color: RED, title: "Mass multifamily distress spreading across Texas", src: "The Promote · Jun 2026", note: "Syndicator capstacks breaking across TX metros — creates entry points below replacement cost in DFW and Houston." },
+  { tag: "Institutional", color: PURPLE, title: "TIAA prospectus reveals a bloodbath of dispositions", src: "The Promote Insider · Jun 2026", note: "Institutions are capitulating on legacy marks — comps resetting in favor of patient, well-capitalized buyers." },
+  { tag: "Capital", color: BLUE, title: "JPMorgan targeting small-company deals in M&A push", src: "WSJ · Jul 2026", note: "Big-bank appetite is moving down-market — supportive backdrop for mid-cap sponsor recaps and platform deals." },
+  { tag: "Capital", color: TEAL, title: "Gold in distressed capstacks: rescue capital earning outsized returns", src: "The Promote Insider · Jun 2026", note: "Pref equity and gap-capital opportunity set expanding — fits preferred structures 1st in line in the stack." },
+  { tag: "Policy", color: NAVY, title: "$260M Minnesota Medicaid funding pause", src: "WSJ · Feb 2026", note: "Direct watch item for Medicaid-waiver AR at MN communities — competitors already report 90–120 day waits." },
+  { tag: "Sector", color: GREEN, title: "Apartment megamerger signals conventional-multi stress", src: "WSJ · May 2026", note: "Rent-pressured conventional multi is consolidating — senior housing record-low supply story stands apart." },
+];
+
+function MarketSignals() {
+  return (
+    <div style={{ padding: "18px 40px 0" }}>
+      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", flexWrap: "wrap", gap: 8 }}>
+        <h3 style={{ margin: 0, color: NAVY, fontSize: 15 }}>Market Signals</h3>
+        <span style={{ fontSize: 11, color: "#888" }}>Curated from WSJ & The Promote (Ten31) — what it means for underwriting</span>
+      </div>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(280px, 1fr))", gap: 10, marginTop: 10 }}>
+        {SIGNALS.map(sig => (
+          <div key={sig.title} style={{ background: "#fff", borderRadius: 8, padding: "12px 14px", boxShadow: "0 1px 3px rgba(0,0,0,0.06)", borderLeft: `4px solid ${sig.color}` }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: 8 }}>
+              <span style={{ background: sig.color, color: "#fff", padding: "1px 8px", borderRadius: 10, fontSize: 10, fontWeight: 700, textTransform: "uppercase", letterSpacing: 0.5 }}>{sig.tag}</span>
+              <span style={{ fontSize: 10, color: "#999", whiteSpace: "nowrap" }}>{sig.src}</span>
+            </div>
+            <div style={{ fontSize: 13, fontWeight: 700, color: NAVY, marginTop: 6, lineHeight: 1.35 }}>{sig.title}</div>
+            <div style={{ fontSize: 11.5, color: "#555", marginTop: 4, lineHeight: 1.5 }}>{sig.note}</div>
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 const TABS = [
   { key: "TX", label: "Texas" },
   { key: "FL", label: "Florida" },
@@ -437,6 +476,8 @@ export default function Dashboard() {
           ))}
         </div>
       </div>
+
+      <MarketSignals />
 
       {/* Tab Nav */}
       <div style={{ display: "flex", gap: 4, padding: "14px 40px 0", flexWrap: "wrap" }}>
