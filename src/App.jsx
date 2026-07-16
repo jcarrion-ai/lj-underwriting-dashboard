@@ -225,7 +225,7 @@ const STATES = {
 
 const SIGNALS = [
   { tag: "Sector", color: GREEN, title: "NIC Q2: occupancy hits 89.9% — 20th straight quarterly gain", src: "NIC MAP · Jul 2026", note: "Inventory up just 0.4% YoY with <16K units under development; 15 of 31 primary markets now above 90%. Rent growth holding above 4%. Scarcity story intact." },
-  { tag: "Rates", color: GOLD, title: "Fed holds — next move may be up, not down", src: "WSJ · Jun 2026", note: "More Fed officials now see higher rates as the next move; 10-yr UST ~4.56% (Jul 13). Underwrite refis and exits with no-cut assumptions." },
+  { tag: "Rates", color: GOLD, title: "Fed holds — next move may be up, not down", src: "WSJ · Jun 2026", note: "More Fed officials now see higher rates as the next move; 10-yr UST ~4.55% (Jul 15). Underwrite refis and exits with no-cut assumptions." },
   { tag: "Distress", color: RED, title: "S2 Capital dissolves $400M first fund — no return of capital", src: "The Promote · Jul 2026", note: "The 2021–22 value-add multi vintage is washing out. Distressed deal flow and displaced talent are both rising." },
   { tag: "Distress", color: RED, title: "Mass multifamily distress spreading across Texas", src: "The Promote · Jun 2026", note: "Syndicator capstacks breaking across TX metros — creates entry points below replacement cost in DFW and Houston." },
   { tag: "Institutional", color: PURPLE, title: "TIAA prospectus reveals a bloodbath of dispositions", src: "The Promote Insider · Jun 2026", note: "Institutions are capitulating on legacy marks — comps resetting in favor of patient, well-capitalized buyers." },
