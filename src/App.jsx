@@ -22,14 +22,14 @@ const PURPLE = "#7c5cbf";
 const STATES = {
   TX: {
     name: "Texas", abbr: "TX", color: "#c44e4e",
-    stats: { pop65: "4.3M", pop65pct: "14.5%", pop75growth: "+12.8% by 2030", netMigration: "+21.1 per 10K", jobGrowth: "0.7%", jobsAdded: "98,000", medianHH: "$75,580", senior65Income: "$52,400", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$5,458", inventoryGrowth: "0.8%", occupancy: "88.8%", rentGrowth: "4.4%" },
-    thesis: "Still a top-3 absolute job creator: +98K jobs YoY through May 2026 (+0.7%) even as national payrolls flatline. Net domestic migration (+67K in 2025) has normalized from the 2022 peak but remains 2nd in the nation. Tier 1 labor economics ($7.25 min wage), massive 75+ population growth, and record-low construction starts in Austin and DFW create a widening supply gap. Active adult and IL remain the sweet spot.",
+    stats: { pop65: "4.3M", pop65pct: "14.5%", pop75growth: "+12.8% by 2030", netMigration: "+21.1 per 10K", jobGrowth: "1.2%", jobsAdded: "177,900", medianHH: "$75,580", senior65Income: "$52,400", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$5,458", inventoryGrowth: "0.8%", occupancy: "88.8%", rentGrowth: "4.4%" },
+    thesis: "#1 absolute job creator in the nation: +177.9K jobs YoY through June 2026 (+1.2%, tied with NC for the best rate) — including +43.4K in June alone, the largest monthly gain of any state — even as national payrolls flatline (+0.3% YoY). Net domestic migration (+67K in 2025) has normalized from the 2022 peak but remains 2nd in the nation. Tier 1 labor economics ($7.25 min wage), massive 75+ population growth, and record-low construction starts in Austin and DFW create a widening supply gap. Active adult and IL remain the sweet spot.",
     msas: [
-      { name: "DFW Metroplex", pop: "8.0M", pop65: "990K", pop75growth: 12.5, occ: 88.5, supplyGrowth: 1.0, alCost: 5500, seniorIncome: 54200, jobGrowth: 0.7, newStarts: 6, composite: 87, topSectors: "Tech, Finance, Healthcare, Defense" },
-      { name: "Austin-Round Rock", pop: "2.5M", pop65: "265K", pop75growth: 13.2, occ: 88.1, supplyGrowth: 0.9, alCost: 5800, seniorIncome: 56800, jobGrowth: 0.8, newStarts: 4, composite: 89, topSectors: "Tech, Govt, Healthcare, Education" },
-      { name: "Houston-Woodlands", pop: "7.4M", pop65: "880K", pop75growth: 11.8, occ: 87.8, supplyGrowth: 0.8, alCost: 5300, seniorIncome: 51600, jobGrowth: 0.5, newStarts: 5, composite: 85, topSectors: "Energy, Healthcare, Mfg, Logistics" },
-      { name: "San Antonio", pop: "2.7M", pop65: "355K", pop75growth: 12.0, occ: 87.0, supplyGrowth: 0.6, alCost: 5000, seniorIncome: 48500, jobGrowth: 0.5, newStarts: 2, composite: 88, topSectors: "Military, Healthcare, Tourism, Cybersec" },
-      { name: "Fort Worth (standalone)", pop: "1.0M", pop65: "122K", pop75growth: 13.5, occ: 89.7, supplyGrowth: 0.5, alCost: 5100, seniorIncome: 50200, jobGrowth: 0.6, newStarts: 1, composite: 90, topSectors: "Defense, Logistics, Manufacturing" },
+      { name: "DFW Metroplex", pop: "8.0M", pop65: "990K", pop75growth: 12.5, occ: 88.5, supplyGrowth: 1.0, alCost: 5500, seniorIncome: 54200, jobGrowth: 1.3, newStarts: 6, composite: 87, topSectors: "Tech, Finance, Healthcare, Defense" },
+      { name: "Austin-Round Rock", pop: "2.5M", pop65: "265K", pop75growth: 13.2, occ: 88.1, supplyGrowth: 0.9, alCost: 5800, seniorIncome: 56800, jobGrowth: 1.2, newStarts: 4, composite: 89, topSectors: "Tech, Govt, Healthcare, Education" },
+      { name: "Houston-Woodlands", pop: "7.4M", pop65: "880K", pop75growth: 11.8, occ: 87.8, supplyGrowth: 0.8, alCost: 5300, seniorIncome: 51600, jobGrowth: 1.0, newStarts: 5, composite: 85, topSectors: "Energy, Healthcare, Mfg, Logistics" },
+      { name: "San Antonio", pop: "2.7M", pop65: "355K", pop75growth: 12.0, occ: 87.0, supplyGrowth: 0.6, alCost: 5000, seniorIncome: 48500, jobGrowth: 0.9, newStarts: 2, composite: 88, topSectors: "Military, Healthcare, Tourism, Cybersec" },
+      { name: "Fort Worth (standalone)", pop: "1.0M", pop65: "122K", pop75growth: 13.5, occ: 89.7, supplyGrowth: 0.5, alCost: 5100, seniorIncome: 50200, jobGrowth: 1.1, newStarts: 1, composite: 90, topSectors: "Defense, Logistics, Manufacturing" },
     ],
     laborDetail: [
       { role: "CNA", avgWage: 15.50, range: "13.50–17.50" },
@@ -72,10 +72,10 @@ const STATES = {
   },
   GA: {
     name: "Georgia", abbr: "GA", color: "#c5973e",
-    stats: { pop65: "1.8M", pop65pct: "16.2%", pop75growth: "+10.2% by 2030", netMigration: "+22.1 per 10K", jobGrowth: "0.2%", jobsAdded: "8,600", medianHH: "$71,355", senior65Income: "$50,100", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$4,395", inventoryGrowth: "0.7%", occupancy: "88.2%", rentGrowth: "4.3%" },
-    thesis: "GA payrolls are inching forward (+8.6K YoY, +0.2%) and Atlanta remains near the bottom of NIC's 31 primary markets on occupancy (86.5% in Q2, ahead of only Miami) — a caution flag on lease-up deals but a potential value entry point for turnaround buyers. GA still ranks 5th nationally in total net migration (+69.9K incl. international) and keeps the lowest AL cost in our target states ($4,395/mo), preserving rent upside. Savannah and Augusta offer lower basis and tighter supply. The half-back phenomenon from FL feeds GA directly.",
+    stats: { pop65: "1.8M", pop65pct: "16.2%", pop75growth: "+10.2% by 2030", netMigration: "+22.1 per 10K", jobGrowth: "0.1%", jobsAdded: "~5,000", medianHH: "$71,355", senior65Income: "$50,100", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$4,395", inventoryGrowth: "0.7%", occupancy: "88.2%", rentGrowth: "4.3%" },
+    thesis: "GA payrolls are barely growing (+0.1% YoY through June) and Atlanta now sits at the very bottom of NIC's 31 primary markets on occupancy (86.0% in Q2, just below Miami's 86.2%) — a caution flag on lease-up deals but a potential value entry point for turnaround buyers. GA still ranks 5th nationally in total net migration (+69.9K incl. international) and keeps the lowest AL cost in our target states ($4,395/mo), preserving rent upside. Savannah and Augusta offer lower basis and tighter supply. The half-back phenomenon from FL feeds GA directly.",
     msas: [
-      { name: "Atlanta-Sandy Springs", pop: "6.3M", pop65: "800K", pop75growth: 10.2, occ: 86.5, supplyGrowth: 0.8, alCost: 4600, seniorIncome: 52400, jobGrowth: 0.2, newStarts: 4, composite: 84, topSectors: "Logistics, Film/Media, Tech, Healthcare" },
+      { name: "Atlanta-Sandy Springs", pop: "6.3M", pop65: "800K", pop75growth: 10.2, occ: 86.0, supplyGrowth: 0.8, alCost: 4600, seniorIncome: 52400, jobGrowth: 0.2, newStarts: 4, composite: 84, topSectors: "Logistics, Film/Media, Tech, Healthcare" },
       { name: "Marietta-Kennesaw", pop: "830K", pop65: "115K", pop75growth: 10.8, occ: 88.6, supplyGrowth: 0.5, alCost: 4400, seniorIncome: 49800, jobGrowth: 0.1, newStarts: 1, composite: 89, topSectors: "Defense (Lockheed), Healthcare, Retail" },
       { name: "Savannah", pop: "420K", pop65: "70K", pop75growth: 11.4, occ: 89.8, supplyGrowth: 0.4, alCost: 4200, seniorIncome: 45200, jobGrowth: 0.4, newStarts: 1, composite: 89, topSectors: "Port/Logistics, Tourism, Military, Mfg" },
       { name: "Augusta", pop: "630K", pop65: "97K", pop75growth: 9.8, occ: 89.5, supplyGrowth: 0.3, alCost: 3900, seniorIncome: 43800, jobGrowth: 0.2, newStarts: 0, composite: 87, topSectors: "Military (Ft. Eisenhower), Healthcare, Cyber" },
@@ -120,8 +120,8 @@ const STATES = {
   },
   NC: {
     name: "North Carolina", abbr: "NC", color: "#3a9e5c",
-    stats: { pop65: "2.1M", pop65pct: "19.2%", pop75growth: "+11.4% by 2030", netMigration: "+75.5 per 10K", jobGrowth: "1.2%", jobsAdded: "61,800", medianHH: "$67,500", senior65Income: "$48,300", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$5,730", inventoryGrowth: "0.8%", occupancy: "89.1%", rentGrowth: "4.4%" },
-    thesis: "#1 in the nation for net domestic migration (+84K in 2025) and one of only two states (with Nevada) posting statistically significant job growth over the past year (+61.8K, +1.2%) — Research Triangle biotech/tech and Charlotte finance keep hiring while the U.S. flatlines. Tier 1 labor and the half-back corridor from FL. Raleigh-Durham is the crown jewel. AL cost has repriced to $5,730 (above the $5,419 national median) — pricing power is real but underwrite rent growth, not rent gap.",
+    stats: { pop65: "2.1M", pop65pct: "19.2%", pop75growth: "+11.4% by 2030", netMigration: "+75.5 per 10K", jobGrowth: "1.2%", jobsAdded: "62,900", medianHH: "$67,500", senior65Income: "$48,300", minWage: "$7.25", cnaAvg: "$15.50", laborTier: 1, avgALmonthly: "$5,730", inventoryGrowth: "0.8%", occupancy: "89.1%", rentGrowth: "4.4%" },
+    thesis: "#1 in the nation for net domestic migration (+84K in 2025) and one of only four states (with TX, MN, and NV) posting statistically significant job growth over the year through June (+62.9K, +1.2%) — Research Triangle biotech/tech and Charlotte finance keep hiring while the U.S. flatlines. Tier 1 labor and the half-back corridor from FL. Raleigh-Durham is the crown jewel. AL cost has repriced to $5,730 (above the $5,419 national median) — pricing power is real but underwrite rent growth, not rent gap.",
     msas: [
       { name: "Raleigh-Durham", pop: "2.2M", pop65: "288K", pop75growth: 11.4, occ: 89.4, supplyGrowth: 0.9, alCost: 5900, seniorIncome: 52800, jobGrowth: 1.0, newStarts: 4, composite: 90, topSectors: "Biotech, Tech, Education (Duke/UNC), Healthcare" },
       { name: "Charlotte-Concord", pop: "2.8M", pop65: "348K", pop75growth: 10.6, occ: 88.8, supplyGrowth: 0.9, alCost: 5800, seniorIncome: 50400, jobGrowth: 0.9, newStarts: 4, composite: 88, topSectors: "Finance (BofA/Wells), Tech, Healthcare, Energy" },
@@ -168,8 +168,8 @@ const STATES = {
   },
   VA: {
     name: "Virginia", abbr: "VA", color: "#1a2744",
-    stats: { pop65: "1.5M", pop65pct: "17.3%", pop75growth: "+9.8% by 2030", netMigration: "+7.1 per 10K", jobGrowth: "-1.2%", jobsAdded: "-52,200", medianHH: "$87,249", senior65Income: "$58,200", minWage: "$12.77", cnaAvg: "$17.00", laborTier: 2, avgALmonthly: "$6,025", inventoryGrowth: "0.5%", occupancy: "89.6%", rentGrowth: "3.9%" },
-    thesis: "Caution: VA lost 52.2K jobs YoY (-1.2%, worst in our target set) as federal workforce cuts hit NoVA — but domestic migration turned positive (+6.3K, first time in four years) and the affluent senior base is intact ($87K median HH, $58K senior income, highest in our targets). Favor Richmond, Virginia Beach, and small metros over NoVA until federal employment stabilizes. Staunton (Baldwin Park) validates the small-market VA thesis. AL cost ($6,025) = premium revenue per unit.",
+    stats: { pop65: "1.5M", pop65pct: "17.3%", pop75growth: "+9.8% by 2030", netMigration: "+7.1 per 10K", jobGrowth: "-1.0%", jobsAdded: "-43,600", medianHH: "$87,249", senior65Income: "$58,200", minWage: "$12.77", cnaAvg: "$17.00", laborTier: 2, avgALmonthly: "$6,025", inventoryGrowth: "0.5%", occupancy: "89.6%", rentGrowth: "3.9%" },
+    thesis: "Caution: VA lost 43.6K jobs YoY through June (-1.0%, still the worst in our target set, though the pace of decline is easing) as federal workforce cuts hit NoVA — but domestic migration turned positive (+6.3K, first time in four years) and the affluent senior base is intact ($87K median HH, $58K senior income, highest in our targets). Favor Richmond, Virginia Beach, and small metros over NoVA until federal employment stabilizes. Staunton (Baldwin Park) validates the small-market VA thesis. AL cost ($6,025) = premium revenue per unit.",
     msas: [
       { name: "NoVA (Arlington/Fairfax)", pop: "3.1M", pop65: "385K", pop75growth: 9.8, occ: 89.0, supplyGrowth: 0.6, alCost: 6900, seniorIncome: 68400, jobGrowth: -1.5, newStarts: 3, composite: 78, topSectors: "Defense, Tech (AWS/Capital One), Govt, Cyber" },
       { name: "Richmond", pop: "1.4M", pop65: "198K", pop75growth: 10.2, occ: 90.3, supplyGrowth: 0.4, alCost: 5800, seniorIncome: 52800, jobGrowth: -0.3, newStarts: 2, composite: 86, topSectors: "Finance (Capital One), Healthcare, Govt, Mfg" },
@@ -192,13 +192,13 @@ const STATES = {
   },
   MW: {
     name: "Midwest", abbr: "MW", color: "#555",
-    stats: { pop65: "~4.6M (OH+IN+NE+MN)", pop65pct: "17.9% avg", pop75growth: "+8.2% avg by 2030", netMigration: "+2.9 avg per 10K", jobGrowth: "+0.1% avg", jobsAdded: "15,500 combined", medianHH: "$71,480 avg", senior65Income: "$49,500 avg", minWage: "$7.25–$12.00", cnaAvg: "$16.50–$18.00", laborTier: "1–2", avgALmonthly: "$4,568–$5,575", inventoryGrowth: "0.5%", occupancy: "88.9%", rentGrowth: "3.5%" },
-    thesis: "The Midwest offers value-basis acquisitions — lower purchase prices per unit (often 40–50% of replacement cost) with newly improving migration: Minnesota posted the largest domestic-migration turnaround in the country in 2025 (-204 to +8,300) and Ohio flipped positive (+13.3K). Payrolls are mixed (OH +0.2%, MN +0.6%, IN -0.3%, NE -0.5%). Columbus is the standout MSA; Indianapolis offers Tier 1 labor; Minneapolis has strong fundamentals but Tier 2 labor costs. Target stable MSAs with healthcare anchors.",
+    stats: { pop65: "~4.6M (OH+IN+NE+MN)", pop65pct: "17.9% avg", pop75growth: "+8.2% avg by 2030", netMigration: "+2.9 avg per 10K", jobGrowth: "+0.4% avg", jobsAdded: "~52,000 combined", medianHH: "$71,480 avg", senior65Income: "$49,500 avg", minWage: "$7.25–$12.00", cnaAvg: "$16.50–$18.00", laborTier: "1–2", avgALmonthly: "$4,568–$5,575", inventoryGrowth: "0.5%", occupancy: "88.9%", rentGrowth: "3.5%" },
+    thesis: "The Midwest offers value-basis acquisitions — lower purchase prices per unit (often 40–50% of replacement cost) with newly improving migration: Minnesota posted the largest domestic-migration turnaround in the country in 2025 (-204 to +8,300) and Ohio flipped positive (+13.3K). Payrolls diverge: Minnesota is now one of only four states with statistically significant YoY job growth (+1.5% through June, +13.2K in June alone), while OH is roughly flat and IN and NE slipped about -0.1%. Columbus is the standout MSA; Indianapolis offers Tier 1 labor; Minneapolis has strong fundamentals but Tier 2 labor costs. Target stable MSAs with healthcare anchors.",
     msas: [
       { name: "Columbus, OH", pop: "2.3M", pop65: "295K", pop75growth: 9.4, occ: 89.5, supplyGrowth: 0.5, alCost: 5400, seniorIncome: 48200, jobGrowth: 0.4, newStarts: 2, composite: 84, topSectors: "Healthcare (OSU), Insurance, Tech, Govt" },
-      { name: "Indianapolis, IN", pop: "2.2M", pop65: "285K", pop75growth: 9.2, occ: 88.6, supplyGrowth: 0.5, alCost: 4600, seniorIncome: 47200, jobGrowth: -0.4, newStarts: 2, composite: 80, topSectors: "Pharma (Lilly), Healthcare, Logistics, Mfg" },
+      { name: "Indianapolis, IN", pop: "2.2M", pop65: "285K", pop75growth: 9.2, occ: 88.6, supplyGrowth: 0.5, alCost: 4600, seniorIncome: 47200, jobGrowth: -0.1, newStarts: 2, composite: 80, topSectors: "Pharma (Lilly), Healthcare, Logistics, Mfg" },
       { name: "Cincinnati, OH", pop: "2.3M", pop65: "332K", pop75growth: 8.8, occ: 89.0, supplyGrowth: 0.4, alCost: 5300, seniorIncome: 47800, jobGrowth: 0.3, newStarts: 2, composite: 80, topSectors: "Consumer Goods (P&G/Kroger), Healthcare, Finance" },
-      { name: "Minneapolis-St. Paul, MN", pop: "3.7M", pop65: "525K", pop75growth: 9.6, occ: 89.7, supplyGrowth: 0.5, alCost: 5300, seniorIncome: 55200, jobGrowth: 0.3, newStarts: 3, composite: 82, topSectors: "Healthcare (Mayo/UHG), Finance, Mfg, Tech" },
+      { name: "Minneapolis-St. Paul, MN", pop: "3.7M", pop65: "525K", pop75growth: 9.6, occ: 89.7, supplyGrowth: 0.5, alCost: 5300, seniorIncome: 55200, jobGrowth: 1.3, newStarts: 3, composite: 82, topSectors: "Healthcare (Mayo/UHG), Finance, Mfg, Tech" },
       { name: "Omaha, NE", pop: "980K", pop65: "132K", pop75growth: 8.4, occ: 88.4, supplyGrowth: 0.4, alCost: 5600, seniorIncome: 49200, jobGrowth: -0.3, newStarts: 1, composite: 77, topSectors: "Insurance (Berkshire), Healthcare, Agri, Finance" },
       { name: "Valparaiso-Merrillville, IN", pop: "185K", pop65: "31K", pop75growth: 8.8, occ: 90.0, supplyGrowth: 0.2, alCost: 4600, seniorIncome: 44600, jobGrowth: 0.1, newStarts: 0, composite: 78, topSectors: "Steel, Healthcare, Chicago commuter market" },
     ],
@@ -224,8 +224,9 @@ const STATES = {
    ════════════════════════════════════════════ */
 
 const SIGNALS = [
-  { tag: "Sector", color: GREEN, title: "NIC Q2: occupancy hits 89.9% — 20th straight quarterly gain", src: "NIC MAP · Jul 2026", note: "Inventory up just 0.4% YoY with <16K units under development; 15 of 31 primary markets now above 90%. Rent growth holding above 4%. Scarcity story intact." },
-  { tag: "Rates", color: GOLD, title: "Fed holds — next move may be up, not down", src: "WSJ · Jun 2026", note: "More Fed officials now see higher rates as the next move; 10-yr UST ~4.55% (Jul 15). Underwrite refis and exits with no-cut assumptions." },
+  { tag: "Sector", color: GREEN, title: "NIC Q2: occupancy hits 89.9% — 20th straight quarterly gain", src: "NIC MAP · Jul 2026", note: "Inventory up just 0.4% YoY with fewer than 7K units started in primary markets over the trailing 12 months; 15 of 31 primary markets now above 90%. Rent growth holding above 4%. Scarcity story intact." },
+  { tag: "Rates", color: GOLD, title: "Fed holds — next move may be up, not down", src: "WSJ / Treasury · Jul 2026", note: "More Fed officials now see higher rates as the next move; 10-yr UST ~4.69% and SOFR 3.64% (Jul 24). Underwrite refis and exits with no-cut assumptions." },
+  { tag: "Sector", color: TEAL, title: "Q2 M&A: 240 seniors housing deals, +26% YoY", src: "LevinPro / Irving Levin · Jul 2026", note: "Announced dollar volume hit $2.5B (+56% YoY); ~820 U.S. deals annualized. Class A stabilized IL/AL cap rates ~6.25–7.5%, and 85% of surveyed investors expect flat-to-lower caps ahead — liquidity is returning to the space." },
   { tag: "Distress", color: RED, title: "S2 Capital dissolves $400M first fund — no return of capital", src: "The Promote · Jul 2026", note: "The 2021–22 value-add multi vintage is washing out. Distressed deal flow and displaced talent are both rising." },
   { tag: "Distress", color: RED, title: "Mass multifamily distress spreading across Texas", src: "The Promote · Jun 2026", note: "Syndicator capstacks breaking across TX metros — creates entry points below replacement cost in DFW and Houston." },
   { tag: "Institutional", color: PURPLE, title: "TIAA prospectus reveals a bloodbath of dispositions", src: "The Promote Insider · Jun 2026", note: "Institutions are capitulating on legacy marks — comps resetting in favor of patient, well-capitalized buyers." },
@@ -498,8 +499,9 @@ export default function Dashboard() {
 
       {/* Footer */}
       <div style={{ background: NAVY, color: "rgba(255,255,255,0.5)", textAlign: "center", padding: "12px 40px", fontSize: 11 }}>
-        Sources: NIC MAP (Q2 2026), U.S. Census Bureau (2025 estimates), BLS (May 2026), A Place for Mom (2026), JLL, CBRE · July 2026
+        Sources: NIC MAP (Q2 2026), U.S. Census Bureau (2025 estimates), BLS (June 2026), A Place for Mom (2026), JLL, CBRE, LevinPro · July 28, 2026
       </div>
     </div>
   );
 }
+
